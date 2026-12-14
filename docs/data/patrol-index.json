@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-13T06:40:46.316Z",
+  "updatedAt": "2026-12-14T06:52:05.656Z",
   "days": [
-    {
-      "date": "2026-11-10",
-      "scanned": 5,
-      "clean": 1,
-      "flagged": 4,
-      "issues": 0,
-      "errors": 0
-    },
     {
       "date": "2026-11-11",
       "scanned": 5,
@@ -235,6 +227,14 @@
     },
     {
       "date": "2026-12-13",
+      "scanned": 5,
+      "clean": 0,
+      "flagged": 5,
+      "issues": 0,
+      "errors": 0
+    },
+    {
+      "date": "2026-12-14",
       "scanned": 5,
       "clean": 0,
       "flagged": 5,
